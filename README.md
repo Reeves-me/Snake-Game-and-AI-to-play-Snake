@@ -1,3 +1,3 @@
-##Snake Game played by an AI##
+# Snake Game Played by an AI #
 
-The goal of this project is to remake the snake game following this YouTube tutorial: https://www.youtube.com/watch?v=1zVlRXd8f7g&t=3925s&pp=ugUHEgVlbi1VUw%3D%3D. Fro
+For this project, I want to make my own Snake game using Python. I am following a YouTube video to learn how to make it. After I finish the game, I want to build an AI that can play it on its own.
